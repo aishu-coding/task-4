@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My profile</title>
+        <style>
+            body{
+                background-color:lightpink;
+                font-family:Arial;
+                text-align:center;
+                margin:40px;
+            }
+            .container {
+                background-color:white;
+                padding:20px;
+                margin:30px;
+                border:2px solid pink;
+
+            }
+            h1{
+                color:purple;
+                font-size:30px;
+            }
+            p{
+                color:black;
+                font-size:16px;
+            }
+            button{
+                background-color:purple;
+                color:white;
+                padding:10px;
+                border:1px solid purple;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Aishwarya</h1>
+            <p>
+                Hi! I am a Computer Science student.
+            I am interested in Artificial Intelligence
+            and research. I enjoy learning new technologies.
+        </p>
+        <h3>My skills</h3>
+        <p>C, pyhton,C++,HTML,CSS,SQL</p>
+        <button
+        onclick="showmessage()">click me</button>
+        <p id="demo></p>"
+
+        </div>
+        <script>
+             let name = "Aishwarya";
+        const course = "Computer Science";
+
+        console.log(name);
+        console.log(course);
+
+        function showMessage() {
+            document.getElementById("demo").innerHTML =
+            "Welcome to my profile!";
+        }
+    </script>
+
+</body>
+</html>
